@@ -13,6 +13,9 @@ highlighter: pygments
 
 permalinks: /tutorial-:title
 
+# list upcoming events (posts dated after the last site build)
+future: true
+
 markdown: kramdown 
 kramdown:   
   extensions: ["strikethrough"]
